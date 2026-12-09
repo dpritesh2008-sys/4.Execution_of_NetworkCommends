@@ -1,4 +1,6 @@
 # 4.Execution_of_NetworkCommands
+## Name : Ritesh DP
+## Reg. No. : 212225040339
 ## AIM :Use of Network commands in Real Time environment
 ## Software : Command Prompt And Network Protocol Analyzer
 ## Procedure: To do this EXPERIMENT- follows these steps:
